@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>North Castle Historical Society · Smith’s Tavern, Armonk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site" id="hdr"><div class="wrap">
+  <a class="brand" href="#home" data-go="home"><span><b>North Castle Historical Society</b><small>Smith’s Tavern, Armonk</small></span></a>
+  <nav class="main" aria-label="Main">
+    <a href="#home" data-go="home">Home</a><a href="#visit" data-go="visit">Visit</a><a href="#events" data-go="events">Events</a><a href="#history" data-go="history">History</a><a href="#join" data-go="join">Join &amp; Give</a>
+    <a class="btn-b" data-cfg-href="donate" target="_blank" rel="noopener">Donate</a>
+  </nav>
+</div></header>
+
+<main id="main">
+<!-- ================= HOME ================= -->
+<section class="view" data-view="home">
+  <div class="story" id="story" style="--scenes:7">
+    <div class="stage" id="stage">
+      <div class="layer low"><img class="bg" data-photo="tavernFront" alt="Smith’s Tavern, a red clapboard building, on an autumn day"><div class="shade"></div><div class="in wrap">
+        <p class="scene-k">North Castle Historical Society</p><h1 class="scene-h">Smith’s Tavern</h1><p class="scene-p">Four historic buildings on Bedford Road in Armonk, kept open by volunteers.</p>
+      </div></div>
+      <div class="layer"><img class="bg" data-photo="grounds" alt="The tavern grounds in autumn"><div class="shade full"></div><div class="in wrap">
+        <p class="scene-k">1797</p>
+        <h2 class="scene-t">For a century, North Castle came here to vote, collect its mail and settle the town’s business.</h2>
+      </div></div>
+      <div class="layer low"><img class="bg" data-photo="tavernSide" alt="Side of Smith’s Tavern above its stone foundation"><div class="shade"></div><div class="in wrap">
+        <p class="scene-k">The tavern</p><h2 class="scene-t">Smith’s Tavern</h2><p class="scene-p">Militia headquarters, stagecoach stop, town clerk’s office and post office. Until the 1840s, the only place in town to vote.</p>
+      </div></div>
+      <div class="layer low"><img class="bg" data-photo="meeting" alt="The shingled 1798 Quaker Meeting House with two front doors"><div class="shade"></div><div class="in wrap">
+        <p class="scene-k">1798</p><h2 class="scene-t">The Quaker Meeting House</h2><p class="scene-p">A plain two-door meeting house where North Castle’s Quakers gathered for silent worship.</p>
+      </div></div>
+      <div class="layer low"><img class="bg" data-photo="smithy" alt="The weathered wooden Brundage Blacksmith Shop among autumn trees"><div class="shade"></div><div class="in wrap">
+        <p class="scene-k">The forge</p><h2 class="scene-t">Brundage Blacksmith Shop</h2><p class="scene-p">Anvil, bellows and the tools a village smith used to shoe horses and mend everything from hinges to plows.</p>
+      </div></div>
+      <div class="layer low"><img class="bg" data-photo="school" alt="The white one-room East Middle Patent Schoolhouse with green shutters"><div class="shade"></div><div class="in wrap">
+        <p class="scene-k">One room</p><h2 class="scene-t">East Middle Patent Schoolhouse</h2><p class="scene-p">One teacher, every grade. Each year Byram Hills fourth graders spend a day here.</p>
+      </div></div>
+      <div class="layer"><img class="bg" data-photo="tablet" alt="Bronze Smith’s Tavern tablet set in a boulder"><div class="shade full"></div><div class="in wrap" style="text-align:center">
+        <p class="scene-k">Come see it</p>
+        <h2 class="scene-h" style="font-size:clamp(46px,8.5vw,118px)" data-cfg="hoursShort"></h2>
+        <p class="scene-p" style="margin-left:auto;margin-right:auto" data-cfg="addressLine"></p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px">
+          <a class="btn-w" href="#visit" data-go="visit">Plan a visit</a>
+          <a class="btn-wo" href="#join" data-go="join">Become a member</a>
+        </div>
+      </div></div>
+      
+<div class="dots" id="dots" aria-hidden="true"></div>
+      <div class="cue" id="cue" aria-hidden="true">Scroll<span></span></div>
+      <div class="credit">Photos: Walter in NY and Daniel Case, <a href="https://commons.wikimedia.org/wiki/Category:Smith_Tavern" target="_blank" rel="noopener">Wikimedia Commons</a></div>
+    </div>
+  </div>
+
+  <div class="wrap section">
+    <div class="note">
+      <div class="reveal"><h2 class="h2" data-cfg="note.title"></h2><p class="muted" style="margin:0" data-cfg="note.date"></p></div>
+      <div class="letter reveal" id="note-body"></div>
+    </div>
+  </div>
+
+  <img class="strip reveal" loading="lazy" data-photo="grounds" alt="The Smith’s Tavern grounds: the tavern, meeting house and blacksmith shop among autumn trees">
+  <div class="wrap section">
+    <div class="row reveal"><h2 class="h2" style="margin:0">Coming up</h2><a class="more" href="#events" data-go="events">All events</a></div>
+    <div class="evcards reveal" id="home-events"></div>
+  </div>
+
+  <div style="background:var(--soft)"><div class="wrap section">
+    <div class="row reveal"><h2 class="h2" style="margin:0">From the archive</h2><a class="more" href="#history" data-go="history">More history</a></div>
+    <div class="grid reveal" id="home-stories" style="--min:290px"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="reveal" style="flex:999 1 520px"><h2>100% volunteer.<br>No government funding.</h2><p>Every tour, every Colonial Craft Day and every repair to a building from the 1700s is paid for by members and neighbors.</p></div>
+    <div class="reveal" style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn-w" data-cfg-href="membership" target="_blank" rel="noopener">Become a member</a><a class="btn-wo" data-cfg-href="donate" target="_blank" rel="noopener">Donate</a></div>
+  </div></div>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="view" data-view="visit" hidden>
+  <div class="wrap pagehead">
+    <h1 class="reveal">Visit Smith’s Tavern</h1>
+    <p class="lead reveal">Walk in during open hours and a volunteer docent will show you all four buildings and the herb garden. No reservation needed.</p>
+  </div>
+  <div class="wrap"><div class="facts reveal" id="visit-facts"></div></div>
+  <div class="wrap section" id="buildings" style="padding-top:clamp(48px,7vw,80px)">
+    <h2 class="h2 reveal">What you’ll see</h2>
+    <div id="visit-buildings"></div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(64px,10vw,110px)">
+    <div class="panel reveal" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between">
+      <div style="flex:999 1 440px"><h2 class="h2" style="font-size:clamp(30px,4vw,44px)">Follow the French</h2><p class="muted" style="margin:0">A free audio driving tour of North Castle’s Revolutionary War sites from the TravelStorys app. Each story plays on its own as you reach the site, even without cell service. Take it any day, even when the tavern is closed.</p></div>
+      <a class="btn ext" data-cfg-href="followTheFrench" target="_blank" rel="noopener">Get the free tour</a>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(72px,10vw,120px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 72px">
+    <div class="reveal">
+      <h2 class="h2">Groups and schools</h2>
+      <p class="muted" style="margin:0 0 14px">Scout troops, clubs, senior groups and classes can book a tour on another day.</p>
+      <p class="muted" style="margin:0 0 14px"><strong style="color:var(--ink)">Colonial Craft Days.</strong> Every fourth grade class in the Byram Hills district spends about five hours on the grounds, rotating through up to 13 stations: candle making, quilting, tinsmithing, quill writing, butter churning and the blacksmith at work.</p>
+      <p class="muted" style="margin:0">Questions about parking or step-free access? Call <a data-cfg-href="phoneTel" data-cfg="phone"></a>.</p>
+    </div>
+    <form class="panel reveal mailform" data-subject="Group tour request" style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">
+      <label class="fl">Your name<input class="inp" name="Name" required></label>
+      <label class="fl">Group or school<input class="inp" name="Group"></label>
+      <label class="fl">How many people<input class="inp" name="Group size" type="number" min="1"></label>
+      <label class="fl">Preferred date<input class="inp" name="Preferred date" type="date"></label>
+      <label class="fl" style="grid-column:1/-1">Phone or email<input class="inp" name="Contact" required></label>
+      <div style="grid-column:1/-1"><button class="btn" type="submit">Request a group tour</button><p class="formnote">Opens an email to the Society with your details filled in.</p></div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= EVENTS ================= -->
+<section class="view" data-view="events" hidden>
+  <div class="wrap pagehead">
+    <h1 class="reveal">Events</h1>
+    <p class="lead reveal">Talks, open houses and our yearly dinner. Every event moves to Past on its own once it’s over.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:64px">
+    <div class="tabs" role="tablist" aria-label="Events">
+      <button role="tab" aria-selected="true" data-etab="upcoming">Upcoming</button>
+      <button role="tab" aria-selected="false" data-etab="anytime">Any time</button>
+      <button role="tab" aria-selected="false" data-etab="past">Past</button>
+    </div>
+    <div id="ev-upcoming" role="tabpanel"></div><div id="ev-anytime" role="tabpanel" hidden></div><div id="ev-past" role="tabpanel" hidden></div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(72px,10vw,120px)">
+    <div class="panel reveal" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between">
+      <div style="flex:999 1 380px"><h2 class="h2" style="font-size:clamp(28px,3.6vw,40px);margin:0 0 6px">Hear about the next one</h2><p class="muted" style="margin:0">One email before each event, and the newsletter a few times a year.</p></div>
+      <a class="btn ext" data-cfg-href="newsletter" target="_blank" rel="noopener">Join the email list</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HISTORY ================= -->
+<section class="view" data-view="history" hidden>
+  <div class="wrap pagehead">
+    <h1 class="reveal">North Castle history</h1>
+    <p class="lead reveal">Armonk, Banksville, the Eastern District and North White Plains: stories, records and pictures, and where to find more.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(72px,10vw,120px)">
+    <div class="tabs" role="tablist" aria-label="History">
+      <button role="tab" aria-selected="true" data-htab="stories">Stories</button>
+      <button role="tab" aria-selected="false" data-htab="research">Research</button>
+      <button role="tab" aria-selected="false" data-htab="media">Video</button>
+      <button role="tab" aria-selected="false" data-htab="rev">Revolutionary War</button>
+      <button role="tab" aria-selected="false" data-htab="vets">Veterans</button>
+    </div>
+    <div data-hpanel="stories" role="tabpanel">
+      <article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px 72px;margin-bottom:72px">
+        <div>
+          <h2 class="h2">The tavern that ran the town</h2>
+          <div class="serif" style="font-weight:400;font-size:21px;line-height:1.6;letter-spacing:-.01em">
+            <p style="margin:0 0 16px">In the 1790s the town board met at the clerk’s house, then walked over to the tavern on Bedford Road. The clerk, Harrison Palmer, ended the walk by buying the tavern. In 1797 he sold it to militia captain John Smith, who was elected town clerk the next year and kept the job for 32 years.</p>
+            <p style="margin:0 0 22px">From 1809 the tavern was also the post office, and until the 1840s it was the only place in town to vote. Smith’s son Samuel succeeded him as clerk in 1830, closed the tavern and farmed the land until his death in 1884.</p>
+          </div>
+          <a class="btn-o ext" data-cfg-href="wikipedia" target="_blank" rel="noopener">Read more about the tavern</a>
+        </div>
+        <ol class="timeline">
+          <li><span class="y">1797</span><span>John Smith buys the tavern from Harrison Palmer.</span></li>
+          <li><span class="y">1798</span><span>Smith is elected town clerk, serving until 1830.</span></li>
+          <li><span class="y">1809</span><span>Smith becomes postmaster; the tavern is the post office.</span></li>
+          <li><span class="y">1884</span><span>Samuel Smith dies and the property is sold.</span></li>
+          <li><span class="y">1977</span><span>The Society makes the tavern its headquarters and museum.</span></li>
+          <li><span class="y">1983</span><span>Listed on the National Register of Historic Places.</span></li>
+        </ol>
+      </article>
+      <div class="grid" id="history-stories" style="--min:290px"></div>
+    </div>
+    <div data-hpanel="research" role="tabpanel" hidden><div id="research-list"></div>
+      <form class="panel mailform" data-subject="Research question" style="margin-top:40px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+        <h3 class="serif" style="font-weight:600;font-size:28px;margin:0;grid-column:1/-1">Ask the archive a question</h3>
+        <label class="fl">Your name<input class="inp" name="Name" required></label>
+        <label class="fl">Your email<input class="inp" name="Email" type="email" required></label>
+        <label class="fl" style="grid-column:1/-1">What are you looking for?<textarea class="inp" name="Question" required></textarea></label>
+        <div style="grid-column:1/-1"><button class="btn" type="submit">Send question</button><p class="formnote">Opens an email to the Society with your question filled in.</p></div>
+      </form>
+    </div>
+    <div data-hpanel="media" role="tabpanel" hidden><div class="grid" id="video-list" style="--min:320px"></div></div>
+    <div data-hpanel="rev" role="tabpanel" hidden style="max-width:860px">
+      <p class="lead" style="margin-bottom:24px">After the Battle of White Plains in 1776, North Castle sat in contested ground between the armies, and Smith’s Tavern served as a militia headquarters.</p>
+      <div id="rev-list"></div>
+    </div>
+    <div data-hpanel="vets" role="tabpanel" hidden style="max-width:860px">
+      <p class="lead" style="margin-bottom:24px">Honor rolls of the men and women from North Castle who served.</p>
+      <div id="vet-list"></div>
+      <p class="muted" style="margin:24px 0 0">Know a veteran we’ve missed? <a data-cfg-href="emailTo" data-cfg="email"></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOIN ================= -->
+<section class="view" data-view="join" hidden>
+  <div class="wrap pagehead">
+    <h1 class="reveal">Join &amp; Give</h1>
+    <p class="lead reveal">We are 100% volunteer and receive no local, state or federal government funding. Members and neighbors are the only reason the tavern is open.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(64px,9vw,100px)">
+    <div class="grid reveal" id="tiers" style="--min:250px;gap:18px"></div>
+    <p class="muted reveal" style="margin:18px 0 0;font-size:16px">Prefer a check? Mail it to <span data-cfg="addressFull"></span>, payable to the North Castle Historical Society.</p>
+  </div>
+  <div class="band"><div class="wrap">
+    <div class="reveal" style="flex:999 1 480px"><h2>Give to the tavern</h2><p>Roofs, sills, chimneys and heat for buildings from the 1700s, and care for the archive. Gifts of any size go straight to that work.</p></div>
+    <div class="reveal"><a class="btn-w ext" data-cfg-href="donate" target="_blank" rel="noopener">Make a gift</a></div>
+  </div></div>
+  <div class="wrap section" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 72px;align-items:center">
+    <img class="photo reveal" style="--ph:360px" loading="lazy" data-photo="evening" alt="Members gathered inside Smith’s Tavern for an evening event">
+    <div class="reveal"><h2 class="h2">Partners in Preservation</h2><p class="muted" style="margin:0 0 22px">Our biggest night of the year: a dinner in Armonk that pays for the upkeep of Smith’s Tavern, the Brundage Blacksmith Shop, the East Middle Patent School and the 1798 Quaker Meeting House.</p><a class="btn" href="#events" data-go="events">See upcoming events</a></div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(72px,10vw,120px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 72px">
+    <form class="mailform reveal" data-subject="I'd like to volunteer">
+      <h2 class="h2">Volunteer</h2>
+      <p class="muted" style="margin:0 0 18px">Everything here runs on volunteers. We train every docent, and most people give a few hours a month.</p>
+      <label class="vol"><input type="checkbox" name="Interest" value="Docent"><span><strong>Docent</strong><span class="muted">Show visitors around during open hours.</span></span></label>
+      <label class="vol"><input type="checkbox" name="Interest" value="Colonial Craft Days"><span><strong>Colonial Craft Days</strong><span class="muted">Run a station for Byram Hills fourth graders.</span></span></label>
+      <label class="vol"><input type="checkbox" name="Interest" value="Archive"><span><strong>Archive</strong><span class="muted">Scan photos and catalog papers.</span></span></label>
+      <label class="vol"><input type="checkbox" name="Interest" value="Garden and grounds"><span><strong>Garden and grounds</strong><span class="muted">Seasonal workdays at the tavern.</span></span></label>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:flex-end"><label class="fl" style="flex:1 1 220px">Your name<input class="inp" name="Name" required></label><button class="btn" type="submit">Sign me up</button></div>
+      <p class="formnote">Opens an email to the Society with your choices filled in.</p>
+    </form>
+    <div class="panel reveal" style="align-self:start">
+      <h2 class="serif" style="font-weight:600;font-size:30px;margin:0 0 8px">The North Castle book</h2>
+      <p class="muted" style="margin:0 0 18px">More than 200 photographs from the Society’s archive, published by Arcadia in 2017. Every copy supports the Society.</p>
+      <a class="btn-o ext" data-cfg-href="shop" target="_blank" rel="noopener">Visit the shop</a>
+      <h2 class="serif" style="font-weight:600;font-size:24px;margin:34px 0 8px">Other ways to give</h2>
+      <p class="muted" style="margin:0">A gift in your will, stock or an employer match. Call <a data-cfg-href="phoneTel" data-cfg="phone"></a> and a trustee will follow up.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div><h2>Visit</h2><span data-cfg="addressFull"></span><br><span data-cfg="hoursShort"></span></div>
+    <div><h2>Contact</h2><a data-cfg-href="phoneTel" data-cfg="phone"></a><br><a data-cfg-href="emailTo" data-cfg="email"></a><br><a data-cfg-href="facebook" target="_blank" rel="noopener">Facebook</a></div>
+    <div><h2>Explore</h2><a href="#visit" data-go="visit">Visit</a><br><a href="#events" data-go="events">Events</a><br><a href="#history" data-go="history">History</a><br><a href="#join" data-go="join">Join &amp; Give</a></div>
+    <div><h2>Newsletter</h2><p class="muted" style="margin:0 0 12px">Events and news a few times a year.</p><a class="btn ext" data-cfg-href="newsletter" target="_blank" rel="noopener">Sign up</a></div>
+  </div>
+  <div class="wrap big-name" aria-hidden="true">North Castle<br>Historical Society</div>
+  <div class="wrap fine2">Building photos by Walter in NY (CC BY-SA 4.0) and Daniel Case (CC BY-SA 3.0) via <a href="https://commons.wikimedia.org/wiki/Category:Smith_Tavern" target="_blank" rel="noopener">Wikimedia Commons</a>. Event and garden photos courtesy of the North Castle Historical Society.<br><br>Incorporated 1971 and chartered by the Regents of the University of the State of New York. 100% volunteer, with no local, state or federal government funding. A 501(c)(3) nonprofit.</div>
+</footer>
+
+<script>
+// Shows a red bar if a script fails, usually a typo in config.js, so a volunteer knows to undo the last change.
+addEventListener('error', function (e) {
+  if (document.querySelector('.cfg-error')) return;
+  var p = document.createElement('p');
+  p.className = 'cfg-error'; p.setAttribute('role', 'alert');
+  p.textContent = 'Part of this page could not load: the website settings need fixing' +
+    (/config\.js$/.test(e.filename || '') && e.lineno ? ' (config.js, around line ' + e.lineno + ')' : '') +
+    '. See “Fixing a mistake” in README.md.';
+  document.body.prepend(p);
+});
+</script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
