@@ -38,7 +38,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .brand svg{width:42px;height:28px;flex-shrink:0}
 .brand b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:19px;line-height:1.1;letter-spacing:-.015em}
 .brand small{display:block;font-size:13px;color:var(--muted)}
-nav.main{display:flex;align-items:center;gap:0 22px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+nav.main{display:flex;align-items:center;gap:0 22px;margin-left:auto;overflow-x:auto;scrollbar-width:none;max-width:100%}
 nav.main::-webkit-scrollbar{display:none}
 nav.main a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;color:var(--ink);font-weight:500;white-space:nowrap;position:relative;flex-shrink:0}
 nav.main a[aria-current="page"]{font-weight:700}
@@ -50,7 +50,7 @@ nav.main a[aria-current="page"]::after{content:"";position:absolute;left:0;right
 .btn-o{background:transparent;color:var(--ink);border:1.5px solid currentColor}
 .btn-w{background:#F4EFE3;color:#13241A}
 .btn-wo{background:transparent;color:#F4EFE3;border:1.5px solid rgba(244,239,227,.7)}
-nav.main .btn-b{min-height:40px;padding:0 18px}
+.donate{min-height:40px;padding:0 18px}
 .ext::after{content:"↗";font-size:.85em;margin-left:2px}
 
 section.view[hidden]{display:none}
@@ -168,8 +168,12 @@ footer.site .fine2{border-top:1px solid var(--rule);padding-top:22px;padding-bot
 .big-name{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.04em;line-height:.9;font-size:clamp(44px,9vw,128px);color:var(--draw);opacity:.9;padding-top:10px;padding-bottom:30px}
 
 @media (max-width:720px){
-  header.site .wrap{padding-top:6px;padding-bottom:2px}
-  nav.main{width:100%;gap:0 18px}
+  header.site .wrap{padding-top:6px;padding-bottom:2px;column-gap:12px}
+  .brand b{font-size:clamp(15px,4.4vw,17px)}
+  .donate{order:1;padding:0 14px;font-size:16px}
+  /* the menu gets its own row so Donate stays on screen beside the name */
+  nav.main{order:2;width:100%;gap:0 16px}
+  nav.main a{font-size:17px}
   .dots{display:none}
 }
 @media (prefers-reduced-motion: reduce){
@@ -181,5 +185,5 @@ footer.site .fine2{border-top:1px solid var(--rule);padding-top:22px;padding-bot
   .reveal{opacity:1;transform:none;transition:none}
   [role="tabpanel"]{animation:none}
 }
-@media (max-width:720px){.layer.low{padding-bottom:56px}.credit{display:none}}
+@media (max-width:720px){.layer.low{padding-bottom:96px}.credit{display:none}}
 .cfg-error{margin:0;padding:16px clamp(18px,4vw,40px);background:var(--brick);color:var(--brick-ink);font-weight:600}
